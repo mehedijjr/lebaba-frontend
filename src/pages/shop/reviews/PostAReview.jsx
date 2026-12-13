@@ -3,7 +3,7 @@ import { useSelector } from "react-redux";
 import { useNavigate, useParams } from "react-router-dom";
 import { useFetchProductByIdQuery } from "../../../redux/features/products/productsApi";
 import { usePostAReviewMutation } from "../../../redux/features/reviews/reviewsApi";
-import { devLog } from "../../../../../backend/src/utils/logger";
+
 
 const PostAReview = ({ isModalOpen, handleCloseReviewModal }) => {
   const { id } = useParams();
