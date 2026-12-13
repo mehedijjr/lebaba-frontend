@@ -52,9 +52,9 @@ const PostAReview = ({ isModalOpen, handleCloseReviewModal }) => {
     };
 
     try {
-      const response = await postAReview(newReview).unwrap();
+      await postAReview(newReview).unwrap();
 
-      devLog("Review submitted:", response);
+      console.log("Review submitted successfully");
 
       alert("Review posted successfully!");
       setRating(0);
