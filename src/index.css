@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+
+@keyframes barScale {
+  0%, 40%, 100% {
+    transform: scaleY(0.05);
+  }
+  20% {
+    transform: scaleY(1);
+  }
+}
+
+
+@theme {
+  --container-screen-2xl: 1400px;
+  --container-custom-1200: 1200px;
+  --container-custom-900: 900px;
+
+  --color-primary: #ed3849;
+  --color-primary-dark: #d23141;
+  --color-primary-light: #f4e5ec;
+
+  --color-text-dark: #0f172a;
+  --color-text-light: #64748b;
+  --color-extra-light: #f8fafc;
+}
